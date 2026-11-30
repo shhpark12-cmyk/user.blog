@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 별걸드림 자선 바자회 초대장</title>
+
+  <!-- 카카오톡/문자 링크 공유 시 미리보기(OG 태그) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="2026 별걸드림 자선 바자회 초대장" />
+  <meta property="og:description" content="12.27(SUN) - 12.28(MON) 11am - 6pm | KG타워 지하 1층 갤러리" />
+  <meta property="og:image" content="./images/og-thumb.png" />
+
+  <!-- 한글 웹폰트(Pretendard) & 영문 포인트 폰트(Aboreto) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aboreto&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background-color: #e9ecf2;
+      color: #191c24;
+      display: flex;
+      justify-content: center;
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .invitation-wrap {
+      width: 100%;
+      max-width: 680px;
+      background-color: #ffffff;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(15, 23, 42, 0.12);
+    }
+
+    /* 공통 섹션 타이틀 */
+    .section-label {
+      font-family: 'Aboreto', serif;
+      font-size: clamp(21px, 4.2vw, 26px);
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    /* 1. 상단 히어로 배너 영역 */
+    .hero {
+      background-color: #2440f0;
+      text-align: center;
+    }
+
+    .hero-banner-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 2. 초대 문구(EVERYTHING & MORE) 영역 */
+    .intro-section {
+      padding: 68px 24px 76px;
+      text-align: center;
+      background-color: #f4f6fa;
+    }
+
+    .intro-section .section-label {
+      color: #2c3550;
+      margin-bottom: 10px;
+      
+    }
+
+    .intro-headline {
+      font-size: clamp(18px, 3.8vw, 22px);
+      font-weight: 500;
+      color: #191c24;
+      line-height: 1.5;
+      margin-bottom: 36px;
+    }
+
+    .intro-headline strong {
+      font-weight: 800;
+    }
+
+    .intro-card {
+      max-width: 560px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 20px rgba(17, 24, 39, 0.04);
+      font-size: clamp(13.5px, 2.9vw, 15px);
+      color: #374151;
+      line-height: 1.85;
+    }
+
+    .intro-card p + p {
+      margin-top: 22px;
+    }
+
+    .intro-card strong {
+      color: #111827;
+      font-weight: 700;
+    }
+
+    /* 3. MAIN PROGRAM 영역 */
+    .program-section {
+      padding: 72px 24px 76px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    .program-section .section-label {
+      color: #111827;
+      font-family: 'Plus Jakarta Sans';
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      margin-bottom: 32px;
+      
+    }
+
+    .program-list {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      text-align: left;
+    }
+
+    .program-card {
+      border-radius: 16px;
+      padding: 26px 28px;
+    }
+
+    .program-card.mint {
+      background-color: #F5FFB9;
+    }
+
+    .program-card.mint .program-title {
+      color: #9A64FF;
+    }
+
+    .program-card.pink {
+      background-color: #FFEAEA;
+    }
+
+    .program-card.pink .program-title {
+      color: #00AF55;
+    }
+
+    .program-card.lavender {
+      background-color: #e6ddfb;
+    }
+
+    .program-card.lavender .program-title {
+      color: #FFF79E;
+    }
+
+    .program-title {
+      font-size: clamp(16px, 3.4vw, 18px);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .program-desc {
+      font-size: clamp(13.5px, 2.8vw, 14.5px);
+      color: #2d333f;
+      line-height: 1.65;
+    }
+
+    /* 4. SCHEDULE 영역 */
+    .schedule-section {
+      padding: 72px 24px 68px;
+      background-color: #3c50e6;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .schedule-section .section-label {
+      font-family: 'Plus Jakarta Sans';
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 32px;
+    }
+
+    .schedule-grid {
+      max-width: 580px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      text-align: left;
+    }
+
+    .day-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background-color: #4f64ee;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .day-header {
+      padding: 16px 14px;
+      text-align: center;
+    }
+
+    .day-header.day1 {
+      background-color: #7DA8FF;
+    }
+
+    .day-header.day2 {
+      background-color: #F28BFF;
+    }
+
+    .day-badge {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .day-date {
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .day-body {
+      padding: 6px 18px 14px;
+      flex: 1;
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 10px;
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+      align-items: start;
+      min-height: 76px;
+    }
+
+    .schedule-row:last-child {
+      border-bottom: none;
+    }
+
+    .schedule-time {
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+
+    .schedule-info-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.4;
+    }
+
+    .schedule-info-sub {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.45;
+      margin-top: 3px;
+    }
+
+    .schedule-note {
+      max-width: 580px;
+      margin: 18px auto 0;
+      text-align: right;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.6;
+    }
+
+    /* 5. 1st LINEUP 영역 */
+    .lineup-section {
+      padding: 72px 24px 68px;
+      background-color: #0b1340;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .lineup-sub {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #d6deff;
+      margin-bottom: 4px;
+    }
+
+    .lineup-title {
+      font-size: clamp(20px, 4.2vw, 25px);
+      font-weight: 800;
+      margin-bottom: 36px;
+    }
+
+    .seller-row {
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 22px 16px;
+    }
+
+    .seller-row + .seller-row {
+      margin-top: 24px;
+    }
+
+    .seller-item {
+      width: 78px;
+      text-align: center;
+    }
+
+    .seller-avatar {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 8px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #1c2766;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .seller-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .seller-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    .lineup-note {
+      margin-top: 34px;
+      font-size: 11.5px;
+      color: #8f9bd1;
+    }
+
+    /* 6. LOCATION & 사전 예약 안내 영역 (시안 반영 수정) */
+    .location-section {
+      padding: 72px 24px 76px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    .location-section .section-label {
+      font-family: 'Pretendard', sans-serif;
+      font-size: clamp(23px, 4.5vw, 28px);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .location-subtitle {
+      font-size: 14.5px;
+      color: #374151;
+      margin-bottom: 32px;
+    }
+
+    /* 약도 일러스트 박스 */
+    .map-illustration {
+      position: relative;
+      max-width: 580px;
+      height: 290px;
+      margin: 0 auto 20px;
+      background-color: #f4f3ec;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    /* 도로 라인 */
+    .map-road-h {
+      position: absolute;
+      top: 46%;
+      left: 0;
+      width: 100%;
+      height: 20px;
+      background-color: #ffffff;
+      transform: translateY(-50%);
+    }
+
+    .map-road-v {
+      position: absolute;
+      top: 0;
+      left: 53.5%;
+      width: 22px;
+      height: 100%;
+      background-color: #ffffff;
+      transform: translateX(-50%);
+    }
+
+    /* 공원/녹지 블록 */
+    .map-park-tl {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      width: 140px;
+      height: 76px;
+      background-color: #e6efe2;
+      border-radius: 12px;
+    }
+
+    .map-park-br {
+      position: absolute;
+      bottom: 24px;
+      right: 22px;
+      width: 138px;
+      height: 92px;
+      background-color: #e6efe2;
+      border-radius: 12px;
+    }
+
+    /* 지하철역 배지 */
+    .station-pill {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: #ffffff;
+      padding: 7px 18px 7px 9px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      border: 1px solid #ebedf0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #191c24;
+      z-index: 2;
+    }
+
+    .station-line {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .line-2 {
+      background-color: #16a34a;
+    }
+
+    .line-5 {
+      background-color: #8b3dff;
+    }
+
+    .line-1 {
+      background-color: #1d4ed8;
+    }
+
+    .station-chungjeongno {
+      top: 48px;
+      left: 48px;
+    }
+
+    .station-seodaemun {
+      top: 48px;
+      left: 60.5%;
+    }
+
+    .station-seoul {
+      bottom: 52px;
+      left: 65.5%;
+    }
+
+    /* 도로명 텍스트 */
+    .road-label {
+      position: absolute;
+      font-size: 12px;
+      font-weight: 600;
+      color: #7c8493;
+      z-index: 2;
+    }
+
+    .road-seosomun {
+      top: 52%;
+      left: 18%;
+    }
+
+    .road-tongil {
+      bottom: 16px;
+      left: 53.5%;
+      transform: translateX(-50%);
+    }
+
+    /* 중앙 목적지 핀 (KG타워 B1) */
+    .map-pin-wrap {
+      position: absolute;
+      top: 47.5%;
+      left: 46%;
+      transform: translate(-50%, -50%);
+      z-index: 5;
+      filter: drop-shadow(0 8px 18px rgba(15, 23, 42, 0.18));
+    }
+
+    .map-pin-box {
+      position: relative;
+      background-color: #191e2b;
+      color: #ffffff;
+      padding: 13px 26px;
+      border-radius: 14px;
+      text-align: center;
+      min-width: 158px;
+    }
+
+    .map-pin-box::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 9px 8px 0 8px;
+      border-style: solid;
+      border-color: #191e2b transparent transparent transparent;
+    }
+
+    .map-pin-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #fde047;
+      line-height: 1.3;
+      margin-bottom: 2px;
+    }
+
+    .map-pin-sub {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #f3f4f6;
+      line-height: 1.3;
+    }
+
+    /* 하단 정보 카드 (장소 / 사전 예약 안내) */
+    .info-action-card {
+      max-width: 580px;
+      margin: 0 auto 14px;
+      background-color: #f3f4f6;
+      border-radius: 18px;
+      padding: 26px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      text-align: left;
+    }
+
+    .info-action-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-eyebrow {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #8b95a1;
+      margin-bottom: 6px;
+    }
+
+    .info-venue-name {
+      font-size: 18px;
+      font-weight: 800;
+      color: #191f28;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .info-detail-text {
+      font-size: 13.5px;
+      color: #4e5968;
+      line-height: 1.65;
+    }
+
+    .naver-guide-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #191f28;
+      margin-bottom: 7px;
+    }
+
+    .naver-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      background-color: #03c75a;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .pill-action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 158px;
+      padding: 15px 22px;
+      border-radius: 999px;
+      background-color: #e6eaf0;
+      color: #191f28;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 0.2s, transform 0.15s;
+    }
+
+    .pill-action-btn:hover {
+      background-color: #dce1ea;
+    }
+
+    /* 7. 하단 주최 / 후원 푸터 */
+    .footer {
+      background-color: #4752c4;
+      color: #ffffff;
+      padding: 24px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-label {
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-logos {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-logo {
+      height: 18px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* 모바일 반응형 최적화 */
+    @media (max-width: 560px) {
+      .intro-section {
+        padding: 52px 18px 60px;
+      }
+      .intro-card {
+        padding: 28px 20px;
+      }
+      .program-section,
+      .schedule-section,
+      .lineup-section,
+      .location-section {
+        padding: 56px 18px 60px;
+      }
+      .schedule-grid {
+        grid-template-columns: 1fr;
+      }
+      .schedule-note {
+        text-align: left;
+      }
+      .seller-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px 10px;
+      }
+      .seller-item {
+        width: auto;
+      }
+
+      /* 모바일 약도 및 하단 카드 조정 */
+      .map-illustration {
+        height: 245px;
+      }
+      .map-park-tl {
+        top: 16px;
+        left: 14px;
+        width: 112px;
+        height: 62px;
+      }
+      .map-park-br {
+        bottom: 16px;
+        right: 14px;
+        width: 110px;
+        height: 74px;
+      }
+      .station-pill {
+        padding: 5px 12px 5px 6px;
+        gap: 6px;
+        font-size: 12px;
+      }
+      .station-line {
+        width: 19px;
+        height: 19px;
+        font-size: 11px;
+      }
+      .station-chungjeongno {
+        top: 34px;
+        left: 20px;
+      }
+      .station-seodaemun {
+        top: 34px;
+        left: 58%;
+      }
+      .station-seoul {
+        bottom: 38px;
+        left: 62%;
+      }
+      .road-seosomun {
+        left: 10%;
+        font-size: 11px;
+      }
+      .map-pin-box {
+        padding: 10px 18px;
+        min-width: 136px;
+      }
+      .map-pin-title {
+        font-size: 14px;
+      }
+      .map-pin-sub {
+        font-size: 11.5px;
+      }
+      .info-action-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px 20px;
+        gap: 16px;
+      }
+      .pill-action-btn {
+        width: 100%;
+      }
+
+      .footer {
+        padding: 22px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+      .footer-logo {
+        height: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="invitation-wrap">
+    <!-- 1. 상단 히어로 배너 -->
+    <header class="hero">
+      <img
+        src="./images/hero-banner.png"
+        alt="12.27(SUN)-12.28(MON) 꿈과 꿈이 만나는 하루 별걸드림 - KG타워 지하 1층 갤러리 (서울시 중구 통일로 92), 11am - 6pm"
+        class="hero-banner-img"
+      />
+    </header>
+
+    <!-- 2. 행사 소개 (EVERYTHING & MORE) -->
+    <section class="intro-section">
+      <h2 class="section-label">EVERYTHING &amp; MORE</h2>
+      <p class="intro-headline">
+        “좋은 물건이 좋은 일로 이어지는”<br />
+        <strong>특별한 만남</strong>에 초대합니다.
+      </p>
+
+      <div class="intro-card">
+        <p>
+          ‘별걸드림’은 좋아하는 마음이 선한 영향력으로 이어지는 <strong>미래세대 희망지원 캠페인</strong>입니다.<br />
+          국민의 생명과 안전을 지키기 위해 헌신한 소방영웅들의 숭고한 희생을 기억하며,<br />
+          KG그룹이 꾸준히 이어온 소방공무원 자녀 장학사업의 일환으로 마련되었습니다.<br />
+          이번 지원을 통해 소방영웅의 자녀들이 ‘희망의 기회’ 속에서 안정적으로 배움을 이어가고,<br />
+          건강하게 미래를 준비하며 성장할 수 있도록 응원하고자 합니다.
+        </p>
+        <p>
+          스타의 소중한 물건이 팬을 만나, 미래세대의 배움, 재능, 희망을 위한 기회가 됩니다.<br />
+          한 해의 끝자락에서 나누는 따뜻한 마음과 착한 소비.<br />
+          <strong>‘2026 별걸드림 자선 바자회’</strong>에서 특별한 시간, 특별한 나눔의 주인공이 되어 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. 주요 프로그램 (MAIN PROGRAM) -->
+    <section class="program-section">
+      <h2 class="section-label">MAIN PROGRAM</h2>
+
+      <div class="program-list">
+        <article class="program-card mint">
+          <h3 class="program-title">현장 바자회 마켓</h3>
+          <p class="program-desc">
+            스타 애장품부터 의류·신발·잡화 등 다양한 일반 기증품까지 상시 판매하여,<br />
+            누구나 부담 없이 참여할 수 있는 착한 소비의 장을 엽니다.
+          </p>
+        </article>
+
+        <article class="program-card pink">
+          <h3 class="program-title">하이라이트 라이브 옥션</h3>
+          <p class="program-desc">
+            주말 핵심 애장품 5~10점을 엄선해 현장 집중 경매를 진행하며,<br />
+            화제성을 극대화하는 특별 이벤트가 진행됩니다.
+          </p>
+        </article>
+
+        <article class="program-card lavender">
+          <h3 class="program-title">애프터 온라인 세일</h3>
+          <p class="program-desc">
+            오프라인 행사 종료 후에도 잔여 물품을 온라인으로 2차 오픈하여,<br />
+            현장에 오지 못한 분들의 나눔 참여를 이어갑니다.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 타임테이블 (SCHEDULE) -->
+    <section class="schedule-section">
+      <h2 class="section-label">SCHEDULE</h2>
+
+      <div class="schedule-grid">
+        <!-- DAY 1 -->
+        <div class="day-card">
+          <div class="day-header day1">
+            <div class="day-badge">DAY 1</div>
+            <div class="day-date">12월 27일 (일) 11:00 ~ 18:00</div>
+          </div>
+          <div class="day-body">
+            <div class="schedule-row">
+              <div class="schedule-time">11:00~<br />18:00</div>
+              <div>
+                <div class="schedule-info-title">스타 애장품 자선 바자회 (상시 운영)</div>
+                <div class="schedule-info-sub">스타 시그니처 애장품·의류·패션잡화·브랜드 굿즈 판매</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">14:00</div>
+              <div>
+                <div class="schedule-info-title">스페셜 라이브 옥션</div>
+                <div class="schedule-info-sub">핵심 출품작 5~10점 현장 집중 경매 진행</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">14:00</div>
+              <div>
+                <div class="schedule-info-title">스페셜 셀러존 (직접 판매)</div>
+                <div class="schedule-info-sub">골때녀·야구여왕 출연진, 170cm 보라 직접 판매 참여</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">17:00</div>
+              <div>
+                <div class="schedule-info-title">스페셜 게스트 현장 방문</div>
+                <div class="schedule-info-sub">강예원</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="day-card">
+          <div class="day-header day2">
+            <div class="day-badge">DAY 2</div>
+            <div class="day-date">12월 28일 (월) 11:00 ~ 18:00</div>
+          </div>
+          <div class="day-body">
+            <div class="schedule-row">
+              <div class="schedule-time">11:00~<br />18:00</div>
+              <div>
+                <div class="schedule-info-title">스타 애장품 자선 바자회 (상시 운영)</div>
+                <div class="schedule-info-sub">스타 시그니처 애장품·의류·패션잡화·브랜드 굿즈 판매</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">14:00</div>
+              <div>
+                <div class="schedule-info-title">스페셜 라이브 옥션</div>
+                <div class="schedule-info-sub">핵심 출품작 5~10점 현장 집중 경매 진행</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">14:00</div>
+              <div>
+                <div class="schedule-info-title">&nbsp;</div>
+              </div>
+            </div>
+
+            <div class="schedule-row">
+              <div class="schedule-time">17:00</div>
+              <div>
+                <div class="schedule-info-title">&nbsp;</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="schedule-note">
+        *모든 수익금은 자선 기금으로 뜻깊게 사용됩니다.<br />
+        * 추가 셀러 및 상세 타임테이블은 추후 순차 공개됩니다.
+      </div>
+    </section>
+
+    <!-- 5. 1차 라인업 (1st LINEUP) -->
+    <section class="lineup-section">
+      <div class="lineup-sub">1st LINEUP</div>
+      <h2 class="lineup-title">참여 셀러 구경하기</h2>
+
+      <!-- 1열 (6명) -->
+      <div class="seller-row">
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/01-gongyoo.png" alt="공유" /></div>
+          <div class="seller-name">공유</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/02-suzy.png" alt="수지" /></div>
+          <div class="seller-name">수지</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/03-jinsunkyu-parkbokyung.png" alt="진선규×박보경" /></div>
+          <div class="seller-name">진선규×박보경</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/04-imsiwan.png" alt="임시완" /></div>
+          <div class="seller-name">임시완</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/05-chooyoungwoo.png" alt="추영우" /></div>
+          <div class="seller-name">추영우</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/06-triples.png" alt="트리플에스" /></div>
+          <div class="seller-name">트리플에스</div>
+        </div>
+      </div>
+
+      <!-- 2열 (5명) -->
+      <div class="seller-row">
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/07-kimjaejoong.png" alt="김재중" /></div>
+          <div class="seller-name">김재중</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/08-lucy.png" alt="루시" /></div>
+          <div class="seller-name">루시</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/09-leeyoungae.png" alt="이영애" /></div>
+          <div class="seller-name">이영애</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/10-songseungheon.png" alt="송승헌" /></div>
+          <div class="seller-name">송승헌</div>
+        </div>
+        <div class="seller-item">
+          <div class="seller-avatar"><img src="./images/sellers/11-hwangheechan.png" alt="황희찬" /></div>
+          <div class="seller-name">황희찬</div>
+        </div>
+      </div>
+
+      <p class="lineup-note">
+        ※ 스타 및 셀러의 현장 참석 일정과 기증 품목은 내부 사정에 따라 일부 변동될 수 있습니다.
+      </p>
+    </section>
+
+    <!-- 6. 오시는 길 & 사전 예약 (LOCATION) -->
+    <section class="location-section">
+      <h2 class="section-label">LOCATION</h2>
+      <p class="location-subtitle">서울 도심 속 따뜻한 갤러리에서 여러분을 기다립니다.</p>
+
+      <!-- 일러스트 약도 -->
+      <div class="map-illustration" role="img" aria-label="KG타워 B1 지하 1층 갤러리 오시는 길 약도 (서대문역 6번, 충정로역, 서울역 인근)">
+        <div class="map-park-tl"></div>
+        <div class="map-park-br"></div>
+
+        <div class="map-road-h"></div>
+        <div class="map-road-v"></div>
+
+        <div class="station-pill station-chungjeongno">
+          <span class="station-line line-2">2</span>
+          <span>충정로역</span>
+        </div>
+
+        <div class="station-pill station-seodaemun">
+          <span class="station-line line-5">5</span>
+          <span>서대문역 6번</span>
+        </div>
+
+        <div class="station-pill station-seoul">
+          <span class="station-line line-1">1</span>
+          <span>서울역</span>
+        </div>
+
+        <span class="road-label road-seosomun">서소문로 방면</span>
+        <span class="road-label road-tongil">통일로</span>
+
+        <div class="map-pin-wrap">
+          <div class="map-pin-box">
+            <div class="map-pin-title">KG타워 B1</div>
+            <div class="map-pin-sub">지하 1층 갤러리</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 장소 안내 카드 -->
+      <div class="info-action-card">
+        <div>
+          <div class="info-eyebrow">장소</div>
+          <div class="info-venue-name">KG타워 지하 1층 갤러리</div>
+          <div class="info-detail-text">
+            서울시 중구 통일로 92, KG타워 지하 1층 갤러리<br />
+            지하철 5호선 서대문역 · 2호선 충정로역 · 1/4호선 서울역 도보 이동 가능
+          </div>
+        </div>
+        <a
+          href="https://map.naver.com/p/search/서울특별시 중구 통일로 92 KG타워"
+          target="_blank"
+          rel="noopener"
+          class="pill-action-btn"
+        >
+          길찾기
+        </a>
+      </div>
+
+      <!-- 방문 시간 사전 예약 안내 카드 -->
+      <div class="info-action-card">
+        <div>
+          <div class="naver-guide-title">
+            <span class="naver-badge">N</span>
+            <span>방문 시간 사전 예약 안내</span>
+          </div>
+          <div class="info-detail-text">
+            예) 12/27(일) 오후 1시 입장 등 희망 시간대를<br />
+            미리 등록해 주세요
+          </div>
+        </div>
+        <!-- 실제 네이버 예약 링크로 href 교체 -->
+        <a
+          href="#reservation"
+          target="_blank"
+          rel="noopener"
+          class="pill-action-btn"
+        >
+          방문 시간 사전 예약
+        </a>
+      </div>
+    </section>
+
+    <!-- 7. 하단 주최 / 후원 푸터 -->
+    <footer class="footer">
+      <div class="footer-group">
+        <span class="footer-label">주최</span>
+        <div class="footer-logos">
+          <img src="./images/logos/logo-edailym.png" alt="이데일리M" class="footer-logo" />
+          <img src="./images/logos/logo-isplus.png" alt="일간스포츠" class="footer-logo" />
+          <img src="./images/logos/logo-economist.png" alt="이코노미스트" class="footer-logo" />
+        </div>
+      </div>
+
+      <div class="footer-group">
+        <span class="footer-label">후원</span>
+        <div class="footer-logos">
+          <img src="./images/logos/logo-foundation.png" alt="문화재단" class="footer-logo" />
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
